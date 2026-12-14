@@ -1,7 +1,9 @@
 {
-  "name": "react-example",
+  "name": "blender-midi-visualizer",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Convert MIDI files into automated Blender 4.0+ Python scripts for 3D bouncing-note music visualizations.",
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
