@@ -1,0 +1,5 @@
+{
+  "name": "Blender 音乐可视化自动化工具",
+  "description": "将 MIDI 文件转换为 Blender 自动化脚本，一键生成精美的弹跳音符拖尾动画。",
+  "requestFramePermissions": []
+}
